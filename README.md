@@ -12,7 +12,7 @@ The project uses **Python, Pandas, NumPy, Scikit-learn, Joblib, and Streamlit** 
 
 ## 💻 GitHub Repository
 
-👉 https://github.com/amanawasthi-lang/Crop-Yield-Prediction
+👉 https://github.com/Rajatky6927/Crop-Yield-Prediction
 
 ---
 
@@ -554,13 +554,10 @@ Possible future improvements include:
 
 ## 👨‍💻 Author
 
-**Aman Awasthi**
+**Rajat yadav**
 
-GitHub:  
-https://github.com/amanawasthi-lang
+GitHub: https://github.com/rajatky6927
 
-LinkedIn:  
-https://www.linkedin.com/in/aman-awasthi-b10886275/
 
 ---
 
